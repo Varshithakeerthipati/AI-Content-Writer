@@ -6,3 +6,5 @@ __pycache__/
 .env
 .streamlit/secrets.toml
 *.gguf
+# Generated project data
+storage/projects/*.json
